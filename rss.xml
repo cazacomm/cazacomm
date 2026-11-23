@@ -8,13 +8,22 @@
     <copyright>© 2026 Caza Comm</copyright>
     <managingEditor>jeremy@cazacomm.fr (Caza Comm)</managingEditor>
     <webMaster>jeremy@cazacomm.fr (Caza Comm)</webMaster>
-    <lastBuildDate>Mon, 16 Nov 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://www.cazacomm.fr/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://www.cazacomm.fr/images/logo.png</url>
       <title>Blog Caza Comm</title>
       <link>https://www.cazacomm.fr/blog/</link>
     </image>
+
+    <item>
+      <title>Choisir le bon thème WordPress</title>
+      <link>https://www.cazacomm.fr/blog/choisir-bon-theme-wordpress-activite/</link>
+      <guid isPermaLink="true">https://www.cazacomm.fr/blog/choisir-bon-theme-wordpress-activite/</guid>
+      <pubDate>Mon, 23 Nov 2026 09:00:00 +0200</pubDate>
+      <category>Web, IA &amp; visibilité locale</category>
+      <description>Vous souhaitez créer un site internet pour votre activité et vous avez opté pour WordPress, une solution flexible et accessible. Mais comment choisir le bon thème qui répondra à vos besoins spécifiques tout en reflétant l'identité de votre entreprise ? Que vous soyez une TPE, une PME, un artisan ou une start-up, ce guide vous accompagne pas à pas dans votre sélection.</description>
+    </item>
 
     <item>
       <title>Comment optimiser votre Google My Business</title>
