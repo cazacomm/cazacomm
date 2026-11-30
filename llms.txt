@@ -52,6 +52,7 @@
 - [Gagnez en efficacité avec un CRM pour vos emails](https://www.cazacomm.fr/blog/automatiser-campagnes-email-grace-crm/) : Découvrez comment un CRM peut optimiser vos campagnes email efficacement.
 - [Comment optimiser votre Google My Business](https://www.cazacomm.fr/blog/creer-page-google-my-business-performante/) : Augmentez votre présence locale avec une page Google My Business optimisée en suivant nos étapes essentielles.
 - [Choisir le bon thème WordPress](https://www.cazacomm.fr/blog/choisir-bon-theme-wordpress-activite/) : Découvrez comment sélectionner un thème WordPress adapté à votre secteur et vos besoins.
+- [Boostez la rapidité de votre site web](https://www.cazacomm.fr/blog/comment-ameliorer-vitesse-chargement-site/) : Découvrez des astuces pour optimiser la vitesse de chargement de votre site web et améliorer l'expérience utilisateur.
 
 ## Ressources techniques
 

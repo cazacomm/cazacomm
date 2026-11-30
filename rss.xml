@@ -8,13 +8,22 @@
     <copyright>© 2026 Caza Comm</copyright>
     <managingEditor>jeremy@cazacomm.fr (Caza Comm)</managingEditor>
     <webMaster>jeremy@cazacomm.fr (Caza Comm)</webMaster>
-    <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://www.cazacomm.fr/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://www.cazacomm.fr/images/logo.png</url>
       <title>Blog Caza Comm</title>
       <link>https://www.cazacomm.fr/blog/</link>
     </image>
+
+    <item>
+      <title>Boostez la rapidité de votre site web</title>
+      <link>https://www.cazacomm.fr/blog/comment-ameliorer-vitesse-chargement-site/</link>
+      <guid isPermaLink="true">https://www.cazacomm.fr/blog/comment-ameliorer-vitesse-chargement-site/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0200</pubDate>
+      <category>Web, IA &amp; visibilité locale</category>
+      <description>Dans un monde numérique où l'immédiateté est de mise, la vitesse de chargement de votre site web est cruciale. Que vous soyez une start-up au Québec ou un commerçant en Belgique, un site rapide améliore non seulement l'expérience utilisateur, mais aussi votre référencement naturel. Voici quelques astuces pour rendre votre site plus performant et compétitif dans la francophonie.</description>
+    </item>
 
     <item>
       <title>Choisir le bon thème WordPress</title>
