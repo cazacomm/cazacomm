@@ -8,13 +8,22 @@
     <copyright>© 2026 Caza Comm</copyright>
     <managingEditor>jeremy@cazacomm.fr (Caza Comm)</managingEditor>
     <webMaster>jeremy@cazacomm.fr (Caza Comm)</webMaster>
-    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://www.cazacomm.fr/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://www.cazacomm.fr/images/logo.png</url>
       <title>Blog Caza Comm</title>
       <link>https://www.cazacomm.fr/blog/</link>
     </image>
+
+    <item>
+      <title>Boostez vos campagnes marketing avec l'IA</title>
+      <link>https://www.cazacomm.fr/blog/integrer-ia-strategie-marketing/</link>
+      <guid isPermaLink="true">https://www.cazacomm.fr/blog/integrer-ia-strategie-marketing/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0200</pubDate>
+      <category>Web, IA &amp; visibilité locale</category>
+      <description>Dans un monde où la personnalisation est la clé du succès, l'intelligence artificielle (IA) s'impose comme une solution incontournable pour les entreprises souhaitant améliorer leurs campagnes marketing. Que vous soyez une TPE, une PME, un indépendant ou une start-up, l'intégration de l'IA peut transformer votre stratégie en France, en Suisse, au Canada francophone et au-delà. Découvrez comment tirer parti de la puissance de l'IA pour personnaliser vos interactions avec vos clients.</description>
+    </item>
 
     <item>
       <title>Boostez la rapidité de votre site web</title>
