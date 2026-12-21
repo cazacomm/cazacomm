@@ -55,6 +55,7 @@
 - [Boostez la rapidité de votre site web](https://www.cazacomm.fr/blog/comment-ameliorer-vitesse-chargement-site/) : Découvrez des astuces pour optimiser la vitesse de chargement de votre site web et améliorer l'expérience utilisateur.
 - [Boostez vos campagnes marketing avec l'IA](https://www.cazacomm.fr/blog/integrer-ia-strategie-marketing/) : Découvrez comment l'IA peut améliorer et personnaliser vos campagnes marketing en France et dans la francophonie.
 - [Techniques de rédaction pour booster votre SEO local](https://www.cazacomm.fr/blog/rediger-textes-efficaces-seo-local/) : Découvrez comment rédiger efficacement pour optimiser votre SEO local.
+- [Optimisation des campagnes Google Ads](https://www.cazacomm.fr/blog/analyser-campagnes-google-ads-google-analytics/) : Suivez et optimisez vos campagnes Google Ads avec des indicateurs clés grâce à Google Analytics.
 
 ## Ressources techniques
 

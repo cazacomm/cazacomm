@@ -8,13 +8,22 @@
     <copyright>© 2026 Caza Comm</copyright>
     <managingEditor>jeremy@cazacomm.fr (Caza Comm)</managingEditor>
     <webMaster>jeremy@cazacomm.fr (Caza Comm)</webMaster>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://www.cazacomm.fr/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://www.cazacomm.fr/images/logo.png</url>
       <title>Blog Caza Comm</title>
       <link>https://www.cazacomm.fr/blog/</link>
     </image>
+
+    <item>
+      <title>Optimisation des campagnes Google Ads</title>
+      <link>https://www.cazacomm.fr/blog/analyser-campagnes-google-ads-google-analytics/</link>
+      <guid isPermaLink="true">https://www.cazacomm.fr/blog/analyser-campagnes-google-ads-google-analytics/</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0200</pubDate>
+      <category>Web, IA &amp; visibilité locale</category>
+      <description>Dans un monde numérique en constante évolution, les TPE, PME, commerçants et artisans doivent maximiser l'efficacité de leurs campagnes publicitaires en ligne. Google Ads, une plateforme publicitaire puissante, offre de nombreuses opportunités pour atteindre un public large dans la francophonie. Cependant, pour en tirer le meilleur parti, il est essentiel de s'appuyer sur des outils d'analyse comme Google Analytics. Découvrez comment suivre et optimiser vos campagnes avec des indicateurs clés.</description>
+    </item>
 
     <item>
       <title>Techniques de rédaction pour booster votre SEO local</title>
