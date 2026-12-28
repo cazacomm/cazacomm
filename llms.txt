@@ -56,6 +56,7 @@
 - [Boostez vos campagnes marketing avec l'IA](https://www.cazacomm.fr/blog/integrer-ia-strategie-marketing/) : Découvrez comment l'IA peut améliorer et personnaliser vos campagnes marketing en France et dans la francophonie.
 - [Techniques de rédaction pour booster votre SEO local](https://www.cazacomm.fr/blog/rediger-textes-efficaces-seo-local/) : Découvrez comment rédiger efficacement pour optimiser votre SEO local.
 - [Optimisation des campagnes Google Ads](https://www.cazacomm.fr/blog/analyser-campagnes-google-ads-google-analytics/) : Suivez et optimisez vos campagnes Google Ads avec des indicateurs clés grâce à Google Analytics.
+- [Les clés d'une landing page qui convertit](https://www.cazacomm.fr/blog/concevoir-landing-page-convertit/) : Découvrez comment transformer vos visiteurs en clients avec une landing page efficace.
 
 ## Ressources techniques
 

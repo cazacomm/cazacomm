@@ -8,13 +8,22 @@
     <copyright>© 2026 Caza Comm</copyright>
     <managingEditor>jeremy@cazacomm.fr (Caza Comm)</managingEditor>
     <webMaster>jeremy@cazacomm.fr (Caza Comm)</webMaster>
-    <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0200</lastBuildDate>
     <atom:link href="https://www.cazacomm.fr/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://www.cazacomm.fr/images/logo.png</url>
       <title>Blog Caza Comm</title>
       <link>https://www.cazacomm.fr/blog/</link>
     </image>
+
+    <item>
+      <title>Les clés d'une landing page qui convertit</title>
+      <link>https://www.cazacomm.fr/blog/concevoir-landing-page-convertit/</link>
+      <guid isPermaLink="true">https://www.cazacomm.fr/blog/concevoir-landing-page-convertit/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0200</pubDate>
+      <category>Web, IA &amp; visibilité locale</category>
+      <description>Dans le monde digital d'aujourd'hui, une landing page bien conçue peut faire la différence entre un simple visiteur et un client fidélisé. Que vous soyez une TPE, PME, start-up ou un artisan, comprendre les éléments essentiels d'une landing page performante est crucial. Cet article vous guide à travers les étapes clés pour optimiser votre page d'accueil et maximiser vos conversions.</description>
+    </item>
 
     <item>
       <title>Optimisation des campagnes Google Ads</title>
